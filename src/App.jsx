@@ -17,6 +17,10 @@ export default function App() {
     setItems((prev) => prev.filter((item) => item.id !== id))
   }
 
+  function runTestLog() {
+    console.log('Howdy pardner')
+  }
+
   return (
     <main className="app">
       <h1>To-do</h1>
@@ -31,6 +35,9 @@ export default function App() {
         />
         <button type="submit">Add</button>
       </form>
+      <button type="button" className="test-button" onClick={runTestLog}>
+        Test
+      </button>
 
       {items.length === 0 ? (
         <p className="empty">No tasks yet.</p>
