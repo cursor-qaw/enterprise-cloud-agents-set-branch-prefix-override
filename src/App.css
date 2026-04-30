@@ -49,6 +49,23 @@
   filter: brightness(1.03);
 }
 
+.test-button {
+  display: inline-block;
+  margin-bottom: 1.25rem;
+  padding: 0.5rem 0.85rem;
+  font: inherit;
+  font-weight: 600;
+  color: #fff;
+  background: #16803c;
+  border: 1px solid #11652f;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.test-button:hover {
+  background: #126d33;
+}
+
 .empty {
   margin: 0;
   color: var(--text-muted);
