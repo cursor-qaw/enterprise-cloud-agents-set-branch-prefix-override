@@ -17,9 +17,18 @@ export default function App() {
     setItems((prev) => prev.filter((item) => item.id !== id))
   }
 
+  function handleTestClick() {
+    console.log('Howdy pardner')
+  }
+
   return (
     <main className="app">
-      <h1>To-do</h1>
+      <div className="header">
+        <h1>To-do</h1>
+        <button className="test-button" type="button" onClick={handleTestClick}>
+          Test
+        </button>
+      </div>
 
       <form className="add" onSubmit={addItem}>
         <input
