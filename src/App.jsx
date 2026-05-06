@@ -17,6 +17,10 @@ export default function App() {
     setItems((prev) => prev.filter((item) => item.id !== id))
   }
 
+  function handleTestClick() {
+    console.log('Howdy pardner')
+  }
+
   return (
     <main className="app">
       <h1>To-do</h1>
@@ -46,6 +50,10 @@ export default function App() {
           ))}
         </ul>
       )}
+
+      <button className="test-button" type="button" onClick={handleTestClick}>
+        Test
+      </button>
     </main>
   )
 }
