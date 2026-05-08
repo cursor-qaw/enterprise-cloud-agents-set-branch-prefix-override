@@ -17,9 +17,17 @@ export default function App() {
     setItems((prev) => prev.filter((item) => item.id !== id))
   }
 
+  function logHowdyPardner() {
+    console.log('Howdy pardner')
+  }
+
   return (
     <main className="app">
       <h1>To-do</h1>
+
+      <button className="test-button" type="button" onClick={logHowdyPardner}>
+        Test
+      </button>
 
       <form className="add" onSubmit={addItem}>
         <input
