@@ -95,3 +95,19 @@
 .list button:hover {
   background: var(--social-bg);
 }
+
+.test-button {
+  margin-top: 1.25rem;
+  padding: 0.5rem 0.85rem;
+  font: inherit;
+  font-weight: 600;
+  color: #fff;
+  background: #15803d;
+  border: 1px solid #166534;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.test-button:hover {
+  background: #166534;
+}
