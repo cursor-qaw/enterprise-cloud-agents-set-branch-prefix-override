@@ -49,6 +49,30 @@
   filter: brightness(1.03);
 }
 
+.test-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1.25rem;
+  padding: 0.5rem 0.85rem;
+  font: inherit;
+  font-weight: 600;
+  color: #fff;
+  background: #16a34a;
+  border: 1px solid #15803d;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.test-button:hover {
+  background: #15803d;
+}
+
+.test-button:focus {
+  outline: 2px solid #22c55e;
+  outline-offset: 2px;
+}
+
 .empty {
   margin: 0;
   color: var(--text-muted);
