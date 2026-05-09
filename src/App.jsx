@@ -5,6 +5,10 @@ export default function App() {
   const [items, setItems] = useState([])
   const [draft, setDraft] = useState('')
 
+  function handleTestClick() {
+    console.log('Howdy pardner')
+  }
+
   function addItem(e) {
     e.preventDefault()
     const text = draft.trim()
@@ -46,6 +50,10 @@ export default function App() {
           ))}
         </ul>
       )}
+
+      <button className="test-button" type="button" onClick={handleTestClick}>
+        Test
+      </button>
     </main>
   )
 }
