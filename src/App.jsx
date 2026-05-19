@@ -20,6 +20,13 @@ export default function App() {
   return (
     <main className="app">
       <h1>To-do</h1>
+      <button
+        type="button"
+        className="test-button"
+        onClick={() => console.log('Howdy pardner')}
+      >
+        Test
+      </button>
 
       <form className="add" onSubmit={addItem}>
         <input
